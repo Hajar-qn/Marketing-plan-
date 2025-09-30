@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>الخطة التسويقية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📌 الخطة التسويقية</h1>
+
+  <!-- 🟢 الخطة الأسبوعية -->
+  <div id="weeklyPlan">
+    <h3>📅 خطة النشر الأسبوعية</h3>
+    <textarea id="weeklyContent" placeholder="اكتب خطة النشر هنا..."></textarea>
+    <button onclick="saveWeekly()">💾 حفظ</button>
+  </div>
+
+  <!-- 🟢 أهم العناوين -->
+  <div id="titlesSection">
+    <h3>📖 أهم العناوين في الخطة التسويقية</h3>
+    <ul id="titlesList"></ul>
+    <input type="text" id="newTitle" placeholder="أضف عنوان جديد">
+    <button onclick="addTitle()">➕ إضافة</button>
+  </div>
+
+  <!-- 🟢 المهام لكل شخص -->
+  <div id="tasksSection">
+    <h3>👥 المهام لكل شخص</h3>
+    <form id="taskForm">
+      <input type="text" id="taskName" placeholder="اسم الشخص" required>
+      <input type="text" id="taskDesc" placeholder="المهمة" required>
+      <input type="date" id="taskDate" required>
+      <button type="submit">➕ إضافة</button>
+    </form>
+
+    <table border="1" style="width:100%; margin-top:10px; border-collapse:collapse; text-align:center;">
+      <thead>
+        <tr>
+          <th>اسم الشخص</th>
+          <th>المهمة</th>
+          <th>الموعد</th>
+          <th>الحالة</th>
+          <th>إجراءات</th>
+        </tr>
+      </thead>
+      <tbody id="tasksTable"></tbody>
+    </table>
+  </div>
+
+  <!-- 🟢 التقييم والتقارير -->
+  <div id="reportsSection" style="margin-top:30px;">
+    <h3>📊 التقييم والتقارير</h3>
+    <textarea id="reportNotes" placeholder="اكتب ملاحظات عامة هنا..." style="width:100%; height:70px;"></textarea>
+    <br><br>
+    <input type="file" id="reportUpload" multiple>
+    <ul id="reportsList" style="margin-top:15px; list-style:none; padding:0;"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
